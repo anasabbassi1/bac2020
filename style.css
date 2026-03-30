@@ -1,0 +1,12 @@
+.zone1{
+    float: left;
+    width: 30%;
+}
+.zone2{
+    float: left;
+    width: 70%;
+}
+iframe{
+    width: 100%;
+    height: 500px;
+}

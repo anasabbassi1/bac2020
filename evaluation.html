@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="js.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <form action="evaluation.php" method="post" onsubmit="return verif2()">
+
+        <fieldset>
+            <legend>Évaluation d'un modèle</legend>
+            <table>
+                <tr>
+                    <td><label for="permis">N°permis:</label></td>
+                    <td><input type="text" name="permis" id="permis"></td>
+                    <td><label for="modèle">modèle:</label></td>
+                    <td><select name="s" id="s">
+                        <option value="0">choisir un modèle</option>
+                        <option value="1">WALLIS IRIS</option>
+                        <option value="2">WALLIS 619</option>
+                        <option value="3">WALLIS 216</option>
+                    </select></td>
+                </tr>
+                <tr>
+                    <td>Notes attribuées:</td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td><label for="securité">Sécurité:</label></td>
+                    <td><input type="text" name="securité" id="securité"></td>
+                    <td><label for="conduite">Conduite:</label></td>
+                    <td><input type="text" name="conduite" id="conduite"></td>
+                    <td><label for="confort">Confort:</label></td>
+                    <td><input type="text" name="confort" id="confort"></td>
+                </tr>
+                <tr>
+                    <td>Je ne suis pas un robot:</td>
+                    <td><input type="checkbox" name="robot" id="robot"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td></td>
+                    <td><input type="reset" value="annuler"><input type="submit" value="ajouter"></td>
+                </tr>
+            </table>
+            
+        </fieldset>
+    </form>
+</body>
+</html>
